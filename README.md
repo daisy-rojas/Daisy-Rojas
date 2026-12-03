@@ -15,6 +15,6 @@ Desde 2021 acompaño a más de 1,000 familias y negocios a crecer con bases sól
 
 🌎 Te hablo en tu idioma y entiendo lo que vives.
 
-🌎 Porque nuestra comunidad merece que alguien le explique las finanzas claro y sin rodeos.
+🤝 Porque nuestra comunidad merece que alguien le explique las finanzas claro y sin rodeos.
 
 📩 ¿Hablamos? Escríbeme y con gusto te oriento.
