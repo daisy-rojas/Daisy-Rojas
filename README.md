@@ -13,6 +13,8 @@ Desde 2021 acompaño a más de 1,000 familias y negocios a crecer con bases sól
 - 📑 Preparación de impuestos
 - ✍️ Notaría pública
 
-🇺🇸🇪🇸 Atención en español e inglés.
+🌎 Te hablo en tu idioma y entiendo lo que vives.
+
+🌎 Porque nuestra comunidad merece que alguien le explique las finanzas claro y sin rodeos.
 
 📩 ¿Hablamos? Escríbeme y con gusto te oriento.
